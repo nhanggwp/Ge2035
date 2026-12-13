@@ -104,7 +104,7 @@ document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{mode=b.datase
 document.getElementById('shuf').onclick=()=>{order=sh(order);DATA.forEach(d=>d.ord=sh([0,1,2,3]));render();};
 document.getElementById('reset').onclick=()=>{if(confirm('Xóa toàn bộ câu trả lời?')){picked={};save();render();scrollTo(0,0);}};
 document.getElementById('q').oninput=e=>{term=e.target.value.trim().toLowerCase();render();};
-fetch('questions.json').then(r=>r.json()).then(d=>{DATA=d;DATA.forEach(x=>x.ord=sh([0,1,2,3]));order=DATA.map((_,i)=>i);render();});
+fetch('questions.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{DATA=d;DATA.forEach(x=>x.ord=sh([0,1,2,3]));order=DATA.map((_,i)=>i);render();});
 </script>
 </body>
 </html>
