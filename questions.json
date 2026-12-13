@@ -448,5 +448,423 @@
    "Deformation -> Deposition -> Erosion -> Redeposition",
    "Deposition -> Erosion -> Redeposition -> Deformation"
   ]
+ },
+ {
+  "t": "What does failure deformation associated with faulting mean?",
+  "o": [
+   "The rock mass is broken",
+   "The rock mass is dissolved by water",
+   "The rock mass melts due to friction",
+   "The rock mass bends like clay"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "On a geological map at a scale of 1:5,000, how many metres in the field does 8 cm on the map correspond to?",
+  "o": [
+   "400 m",
+   "4,000 m",
+   "4 m",
+   "40 m"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "What is the purpose of analysing microstructures and the paleostress ellipsoid?",
+  "o": [
+   "To determine the tectonic mechanism (compression, extension, strike-slip) that formed structures such as fractures and faults",
+   "To predict the time and location of future earthquakes",
+   "To precisely measure the frictional strength of present-day fault surfaces",
+   "To determine the chemical composition of fluids moving through fractures"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "In the context of understanding tectonic mechanisms, which of the following is NOT listed as an important consideration in the course material?",
+  "o": [
+   "The age of fossils found in the folded layers",
+   "The special relationship from folding to faulting",
+   "Experimental simulation of the folding process",
+   "The geometry of the fold"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "Which of the following is a prominent geological feature of the Pongour Waterfall area in Lam Dong?",
+  "o": [
+   "Mainly horizontally bedded Dakrium sandstone (K2dr)",
+   "Mainly intensely karstified limestone",
+   "Formed by slow tectonic activity over more than 20 million years",
+   "Contains stalagmite columns up to 70 m high"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "Which geological map classification has the smallest scale (covering the largest area)?",
+  "o": [
+   "General scale (1:1,000,000 and smaller)",
+   "Small scale (1:1,000,000 to 1:500,000)",
+   "Medium scale (1:200,000 to 1:100,000)",
+   "Large scale (1:50,000 and 1:25,000)"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "A nonconformity is an erosion surface separating younger sedimentary rocks from which type of rock below?",
+  "o": [
+   "Older igneous or metamorphic rocks",
+   "Unconsolidated volcanic ash layers",
+   "Older tilted sedimentary layers",
+   "Older horizontal sedimentary layers"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "According to Fleuty's classification based on the plunge of the fold axis, a fold with a plunge of 5° is called:",
+  "o": [
+   "Gently plunging fold",
+   "Moderately plunging fold",
+   "Steeply plunging fold"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "Sinistral (left-lateral) and dextral (right-lateral) slip are used to describe which characteristic of a fault?",
+  "o": [
+   "The relative slip direction of the rock blocks in a strike-slip fault",
+   "The dip angle of the fault plane",
+   "The rock type affected by the fault",
+   "A combination of horizontal and vertical movement"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "In a normal fault, which of the following is correct?",
+  "o": [
+   "The hanging wall moves down relative to the footwall, and the maximum principal stress (σ1) is vertical",
+   "The hanging wall moves up relative to the footwall, and the minimum principal stress (σ3) is vertical",
+   "The blocks slide horizontally past each other, and the intermediate principal stress (σ2) is vertical",
+   "The hanging wall moves down relative to the footwall, and the maximum principal stress (σ1) is horizontal"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Question 41: Choose the correct names of the faults in the order shown in the figure.",
+  "o": [
+   "1 – Normal fault, 2 – Reverse fault, 3 – Sinistral (left-lateral) strike-slip fault, 4 – Dextral (right-lateral) strike-slip fault",
+   "1 – Reverse fault, 2 – Normal fault, 3 – Dextral strike-slip fault, 4 – Sinistral strike-slip fault",
+   "1 – Reverse fault, 2 – Normal fault, 3 – Sinistral strike-slip fault, 4 – Dextral strike-slip fault",
+   "1 – Normal fault, 2 – Reverse fault, 3 – Dextral strike-slip fault, 4 – Sinistral strike-slip fault"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Based on the figure described, choose the correct statement.",
+  "o": [
+   "Normal fault, σ1 is the maximum vertical stress, stylolitic joints are horizontal",
+   "Normal fault, σ3 is the minimum horizontal stress, stylolitic joints are vertical",
+   "Reverse fault, σ3 is the minimum horizontal stress, extension fractures are horizontal",
+   "Reverse fault, σ1 is the maximum vertical stress, extension fractures are horizontal"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "In nature, objects whose structure and properties are the same in all directions are called:",
+  "o": [
+   "Homogeneous, isotropic",
+   "Homogeneous, anisotropic",
+   "Heterogeneous, isotropic",
+   "Heterogeneous, anisotropic"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "What is the main difference between the crest point and the hinge point of a fold?",
+  "o": [
+   "The crest point is defined by the greatest height, whereas the hinge point is defined by the greatest curvature",
+   "The crest point is the lowest point, whereas the hinge point is the highest point",
+   "The crest point relates to cylindrical folds, whereas the hinge point relates to non-cylindrical folds",
+   "There is no difference; the two terms are interchangeable"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "Why can't geologists immediately determine the fault type from a single set of geophysical well logs?",
+  "o": [
+   "Because they do not yet know the \"true\" stratigraphic thickness of the area for comparison",
+   "Because strike-slip faults do not appear on well logs",
+   "Because fault type can only be determined from drill cores, not well logs",
+   "Because borehole instruments are not sensitive enough to detect faults"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Question 44: The figure above is characteristic of which type of strain?",
+  "o": [
+   "Dilation (expansion)",
+   "Shift (translation)",
+   "Bending"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Question 45: Based on the relationship between the three stress components shown in the figure, what fault will be formed?",
+  "o": [
+   "Normal fault",
+   "Strike-slip fault",
+   "Reverse fault"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Question 48: According to the figure, what type of unconformity is this?",
+  "o": [
+   "Nonconformity",
+   "Blended unconformity",
+   "Disconformity",
+   "Local unconformity",
+   "Angular unconformity"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "[Figure] Question 46: What type of unconformity is shown in the figure?",
+  "o": [
+   "Angular unconformity",
+   "Disconformity",
+   "Nonconformity",
+   "Blended unconformity",
+   "Local unconformity"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "The formation of folds and reverse faults is usually associated with an environment dominated by which type of principal stress?",
+  "o": [
+   "Compressional stress",
+   "Tensional stress",
+   "Shear stress"
+  ],
+  "src": "LMS (đáp án đã xác nhận)"
+ },
+ {
+  "t": "When measuring a rock layer, if the strike is nearly parallel to the topographic contour lines, this indicates:",
+  "o": [
+   "The layer is nearly horizontal",
+   "The layer dips steeply",
+   "The layer dips to the North",
+   "The data are wrong"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "The sign of a syncline on a geological map is:",
+  "o": [
+   "The youngest layer is in the centre",
+   "The oldest layer is in the centre",
+   "Metamorphic grade increases progressively",
+   "The bedding surface is flat"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "When observing a section of horizontally bedded layers, one can determine:",
+  "o": [
+   "The sequence of deposition through time",
+   "The degree of metamorphism",
+   "The composition of the parent magma",
+   "The direction of Earth's magnetic field reversals"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "In geological map interpretation, analysing the outcrop triangle (V-rule) helps to:",
+  "o": [
+   "Determine the true thickness of the layer and the structural form",
+   "Calculate the exact absolute age of the formation",
+   "Identify the main type of igneous rock in the area",
+   "Replace seismic surveying"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "A \"conjugate joint pair\" in structural geology is understood as:",
+  "o": [
+   "Two joint sets that developed simultaneously in the same stress field",
+   "Two joint sets formed by two completely different stress phases",
+   "Two joint sets that are always perpendicular to each other",
+   "Two joints with the same azimuth but different dip angles"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "A rock layer dipping 30° to the West is overlain by a horizontal layer. This indicates:",
+  "o": [
+   "An angular unconformity",
+   "Open folding",
+   "An original section",
+   "A younger rock layer"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "When inclined layers alternate with horizontal layers, this indicates:",
+  "o": [
+   "A tectonic break (interruption)",
+   "A uniform depositional environment",
+   "No geological activity",
+   "Everything is igneous rock"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "If horizontal rock layers are truncated by an erosion surface and then covered by new sediment, we are observing:",
+  "o": [
+   "A disconformity (parallel unconformity)",
+   "An eruption surface",
+   "An angular unconformity",
+   "Regional metamorphism"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "Unconformable relationships are important in mapping because they:",
+  "o": [
+   "Allow the relative age of rocks to be determined",
+   "Cannot be observed in the field",
+   "Occur only in igneous rocks",
+   "Are always horizontal"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "In bed measurements, the notation \"20∠45E\" means:",
+  "o": [
+   "Strike azimuth 20°, dipping 45° to the East",
+   "Dip 20°, azimuth 45°",
+   "Layer thickness 20 cm",
+   "Displacement rate 45 cm/year"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "A horizontally bedded sequence that changes from coarse to fine grains upward indicates:",
+  "o": [
+   "Decreasing energy of the environment",
+   "Increasing energy of the environment",
+   "Volcanic eruption",
+   "Magma intrusion"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "The sign of a fault on a geological map is:",
+  "o": [
+   "The rock layers are interrupted (offset)",
+   "The rock layers are continuous",
+   "The rock layers are normal",
+   "The rock formation becomes thicker"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "A road offset horizontally by about 10 m after an earthquake is evidence of:",
+  "o": [
+   "A strike-slip fault",
+   "A normal fault",
+   "A kink fold",
+   "A reverse fault"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "When conjugate joint pairs are shown on a rose diagram or a pole diagram, the main purpose is to:",
+  "o": [
+   "Determine the principal stress direction controlling the area",
+   "Calculate the absolute age of the joints",
+   "Distinguish the minerals filling the joints",
+   "Measure the average aperture of the joints"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "Constructing a geological cross-section requires:",
+  "o": [
+   "Choosing a line perpendicular to the main structure",
+   "Choosing a line parallel to the structure",
+   "Following the roads",
+   "Any arbitrary line"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "A fold whose two limbs have different dip angles indicates:",
+  "o": [
+   "An asymmetrical fold",
+   "It is a fault",
+   "A symmetrical fold",
+   "It is not a fold"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "In a rose diagram, the length of the petals (rays) represents:",
+  "o": [
+   "The number of joints with the same azimuth",
+   "The dip of the joints",
+   "The age of the joints",
+   "The average joint aperture"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "The advantage of showing conjugate joint pairs on a diagram, compared with describing each joint separately, is that it:",
+  "o": [
+   "Clearly shows the orientation relationship between the joints and the stress",
+   "Helps identify the type of magma that formed the rock",
+   "Calculates the burial depth of the sediments",
+   "Completely eliminates errors in field measurements of joint azimuth"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "On a geological map, the sudden disappearance of a rock layer may be caused by:",
+  "o": [
+   "A fault displacing the layer",
+   "A change in the depositional environment",
+   "Magmatic activity",
+   "Wind erosion"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
+ },
+ {
+  "t": "The main purpose of using a rose diagram in structural geology interpretation is to:",
+  "o": [
+   "Determine the dominant stress direction",
+   "Predict the mineral composition of the rock",
+   "Calculate the burial depth of the formation",
+   "Classify the origin of the magma"
+  ],
+  "src": "Quiz ĐCKT",
+  "unsure": true
  }
 ]
