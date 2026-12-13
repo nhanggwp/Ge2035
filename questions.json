@@ -1,0 +1,452 @@
+[
+ {
+  "t": "In Anderson's classification of strike-slip faults, which principal stress axis is oriented vertically?",
+  "o": [
+   "Intermediate principal stress (sigma 2)",
+   "Maximum principal stress (sigma 1)",
+   "Minimum principal stress (sigma 3)",
+   "Shear stress trajectory axis"
+  ]
+ },
+ {
+  "t": "What is the primary cause of deformation in natural geological formations?",
+  "o": [
+   "Both internal tectonic forces and external gravitational forces",
+   "External surface forces only",
+   "Internal forces only",
+   "Atmospheric pressure changes only"
+  ]
+ },
+ {
+  "t": "How long has the karstification process (chemical weathering of limestone) creating Ha Long Bay's landscape been ongoing?",
+  "o": [
+   "More than 20 million years",
+   "Since 1994",
+   "2 to 5 million years",
+   "340 to 250 million years"
+  ]
+ },
+ {
+  "t": "Flexural-slip folding mechanism predominantly occurs under what rock and stress conditions?",
+  "o": [
+   "Competent layered rocks at low to moderate metamorphic grade",
+   "Incompetent homogenous mudstone at high temperature",
+   "Highly ductile magma bodies during intrusion",
+   "Unconsolidated sand undergoing liquefaction"
+  ]
+ },
+ {
+  "t": "What does brittle failure mean in the context of faulting activity?",
+  "o": [
+   "Rock material breaks and fractures along a localized plane",
+   "Rock material bends smoothly like plastic clay",
+   "Rock material dissolves into circulating hydrothermal water",
+   "Rock material melts completely due to frictional heat"
+  ]
+ },
+ {
+  "t": "Under which conditions is a rock mass more likely to exhibit ductile behavior rather than brittle behavior?",
+  "o": [
+   "High temperature, high confining pressure",
+   "Low temperature, low confining pressure",
+   "Low temperature, high confining pressure",
+   "High temperature, low confining pressure"
+  ]
+ },
+ {
+  "t": "In Quang Ninh (Tan Mai area), observing Jurassic J1-2 hc sedimentary layers directly overlying Ordovician-Silurian O3-S1 tm folded beds indicates:",
+  "o": [
+   "Angular unconformity",
+   "Reverse fault contact",
+   "Nonconformity",
+   "Disconformity"
+  ]
+ },
+ {
+  "t": "A fold in which the two limbs are nearly parallel to each other (interlimb angle 0° to 10°) is classified as what type of fold?",
+  "o": [
+   "Isoclinal fold",
+   "Gentle fold",
+   "Open fold",
+   "Fan fold"
+  ]
+ },
+ {
+  "t": "According to Fleuty's classification, a fold with an interlimb angle of 85° is classified as which type?",
+  "o": [
+   "Open fold",
+   "Tight fold",
+   "Close fold",
+   "Gentle fold"
+  ]
+ },
+ {
+  "t": "Which geological process is the fundamental cause for the creation of regional unconformities?",
+  "o": [
+   "Tectonic uplift combined with subaerial weathering and erosion",
+   "Continuous ocean floor spreading without sea-level changes",
+   "Deep-seated contact metamorphism",
+   "Radioactive decay within mudstones"
+  ]
+ },
+ {
+  "t": "The line of intersection between two intersecting planar structural joints (e.g., J1 and J2) is plotted on a stereonet as a:",
+  "o": [
+   "Single point (trend and plunge vector)",
+   "Straight parallel line",
+   "Closed ellipse loop",
+   "Bisecting great circle"
+  ]
+ },
+ {
+  "t": "If two parallel sedimentary sequences are stacked together but contain an irregular erosional boundary between them, what structure is present?",
+  "o": [
+   "Disconformity",
+   "Angular unconformity",
+   "Nonconformity",
+   "Conformable contact"
+  ]
+ },
+ {
+  "t": "To determine the 'absolute age' of any lithological bed in a geological sequence, what method is required?",
+  "o": [
+   "Radiometric isotope analysis of suitable minerals/fossils",
+   "Measuring grain-size distribution ratios",
+   "Identifying relative superposition position",
+   "Measuring joint orientation density"
+  ]
+ },
+ {
+  "t": "Which term refers to the locus of points of maximum curvature on a folded rock surface?",
+  "o": [
+   "Hinge line",
+   "Crest line",
+   "Trough line",
+   "Inflection line"
+  ]
+ },
+ {
+  "t": "For standard lectures, how many basic mandatory components make up a complete geological map?",
+  "o": [
+   "9 basic components",
+   "7 basic components",
+   "8 basic components",
+   "10 basic components"
+  ]
+ },
+ {
+  "t": "What is the correct sequence of deformation phases experienced by a rock material under gradually increasing differential stress?",
+  "o": [
+   "Elastic -> Ductile -> Fracture",
+   "Ductile -> Elastic -> Fracture",
+   "Elastic -> Fracture -> Ductile",
+   "Fracture -> Elastic -> Ductile"
+  ]
+ },
+ {
+  "t": "What is the primary geological significance of an unconformity in a stratigraphic section?",
+  "o": [
+   "It represents a hiatus (gap in time) caused by non-deposition or erosion",
+   "It marks continuous uninterrupted deep-marine deposition",
+   "It identifies igneous magma intrusion pathways",
+   "It defines planar fault displacement vectors"
+  ]
+ },
+ {
+  "t": "On an equal-angle Wulff stereonet projection, planar geological features such as joints and faults are represented as:",
+  "o": [
+   "Great circle arcs and pole points",
+   "Straight horizontal vectors",
+   "Concentric circle rings",
+   "Parabolic curves"
+  ]
+ },
+ {
+  "t": "Vertical rock strata on a geological contour map are identified by which contour interaction behavior?",
+  "o": [
+   "Strata boundaries cut straight across topographic contour lines without deflecting in valleys",
+   "Strata boundaries run parallel to elevation contours",
+   "Strata boundaries form sharp V-shapes pointing upstream",
+   "Strata boundaries form circular closed loops"
+  ]
+ },
+ {
+  "t": "On a geological contour map, horizontal rock strata are recognized by which characteristic contour pattern?",
+  "o": [
+   "Strata boundaries run strictly parallel to topographic elevation contours",
+   "Strata boundaries cross contour lines at right angles",
+   "Strata boundaries form V-shapes pointing upstream",
+   "Strata boundaries form V-shapes pointing downstream"
+  ]
+ },
+ {
+  "t": "In a normal fault tectonic regime, what is the orientation of the maximum principal stress axis (sigma 1)?",
+  "o": [
+   "Maximum principal stress (sigma 1) is vertical due to gravity/overburden",
+   "Maximum principal stress (sigma 1) is horizontal",
+   "Intermediate principal stress (sigma 2) is vertical",
+   "Minimum principal stress (sigma 3) is vertical"
+  ]
+ },
+ {
+  "t": "In the Universal Transverse Mercator (UTM) projection system, which zones cover the entire territory of Vietnam?",
+  "o": [
+   "Zones 48, 49, and 50",
+   "Zones 46, 47, and 48",
+   "Zones 47, 48, and 49",
+   "Zones 50, 51, and 52"
+  ]
+ },
+ {
+  "t": "Which fault rock material is characterized as a clay-rich, fine-grained, uncemented cataclasite formed by brittle grinding along fault surfaces?",
+  "o": [
+   "Fault gouge",
+   "Mylonite",
+   "Pseudotachylite",
+   "Granite gneiss"
+  ]
+ },
+ {
+  "t": "If a borehole passes through a normal fault, how will the recorded stratigraphic column compare to the intact section?",
+  "o": [
+   "A portion of the stratigraphic section is missing and the section length is shortened",
+   "A portion of the section is repeated and section length is elongated",
+   "The section order is completely inverted without thickness change",
+   "No log change is observable across the fault boundary"
+  ]
+ },
+ {
+  "t": "Which research method uses techniques such as seismic reflection to create images of subsurface geological structures, including folds?",
+  "o": [
+   "Geophysical survey",
+   "Analysis of rock orientation",
+   "Sedimentary geological survey",
+   "Remote sensing"
+  ]
+ },
+ {
+  "t": "Which of the following types of deformation involves only a change in the position of an object without changing its shape, size, or orientation?",
+  "o": [
+   "Translation (Shift)",
+   "Rotation",
+   "Dilation",
+   "Distortion"
+  ]
+ },
+ {
+  "t": "Ha Long Bay core heritage area recognized by UNESCO covers approximately what geographic area and island count?",
+  "o": [
+   "Core area of 434 km² (or 335 km² core zone) with around 775 islands",
+   "Core area of 295 km² with 500 islands",
+   "Core area of 150 km² with 200 islands",
+   "Core area of 600 km² with 1000 islands"
+  ]
+ },
+ {
+  "t": "Son Doong Cave (Quang Binh), recognized as the world's largest natural cave passage, has an approximate continuous passage length of:",
+  "o": [
+   "9 km",
+   "70 m",
+   "150 m",
+   "2.5 km"
+  ]
+ },
+ {
+  "t": "According to petroleum geology principles, what is a direct industrial application of the 'Anticline Theory'?",
+  "o": [
+   "Predicting the location, shape, and extent of structural petroleum reservoirs",
+   "Analyzing the chemical composition of crude oil hydrocarbons",
+   "Determining the absolute radiometric age of reservoir cap rocks",
+   "Simulating volcanic magma chamber mechanics"
+  ]
+ },
+ {
+  "t": "Which investigation method is most suitable for visualizing large-scale regional fold geometries prior to field mapping?",
+  "o": [
+   "Remote sensing imagery analysis",
+   "Drilling exploratory core boreholes",
+   "Direct hand-specimen petrographic analysis",
+   "Measuring localized outcrop joints"
+  ]
+ },
+ {
+  "t": "For a cylindrical rock sample of 6m diameter and 6m height, a two-times volume dilation yields approximately what volume?",
+  "o": [
+   "340 m³",
+   "450 m³",
+   "400 m³",
+   "310 m³"
+  ]
+ },
+ {
+  "t": "On what scientific principle is the 'absolute age' dating methodology established?",
+  "o": [
+   "Radiometric decay rates of radioactive isotopes and precise fossil assemblages",
+   "Law of Original Horizontality",
+   "Cross-cutting fault relationships",
+   "Fold axis orientation vectors"
+  ]
+ },
+ {
+  "t": "How is a Disconformity primarily distinguished from an Angular Unconformity?",
+  "o": [
+   "Bedding planes above and below the erosional surface remain parallel",
+   "Disconformity involves folded metamorphic basement rocks",
+   "Disconformity contains no evidence of physical erosion",
+   "It only forms at intrusive igneous rock boundaries"
+  ]
+ },
+ {
+  "t": "What evidence in overlying sedimentary strata strongly confirms the presence of an underlying Nonconformity?",
+  "o": [
+   "Basal conglomerate containing clasts derived from underlying intrusive igneous/metamorphic basement",
+   "Identical marine index fossils above and below",
+   "Continuous parallel shale laminations",
+   "Thermal contact metamorphism in the upper sedimentary beds"
+  ]
+ },
+ {
+  "t": "Polished, striated fault rock surfaces that indicate the direction of slip vector movement are known as:",
+  "o": [
+   "Slickensides and striations",
+   "Stylolitic columns",
+   "Bedding cleavage traces",
+   "Unconformity basal conglomerates"
+  ]
+ },
+ {
+  "t": "In a compressive tectonic regime producing reverse faults, what is Anderson's state of stress configuration?",
+  "o": [
+   "Maximum (sigma 1) and intermediate (sigma 2) stresses are horizontal; minimum stress (sigma 3) is vertical",
+   "Maximum stress (sigma 1) is vertical; intermediate (sigma 2) and minimum (sigma 3) are horizontal",
+   "Intermediate stress (sigma 2) is vertical; maximum (sigma 1) and minimum (sigma 3) are horizontal",
+   "All three principal stress axes have equal hydrostatic magnitudes"
+  ]
+ },
+ {
+  "t": "In Ramsay's dip-isogon fold classification, Class 1B folds (Parallel folds) are characterized by which geometric property?",
+  "o": [
+   "Constant orthogonal layer thickness across hinge and limbs",
+   "Constant vertical layer thickness parallel to axial surface",
+   "Thickened hinges and thinned limbs",
+   "Convergent dip isogons towards the outer arc"
+  ]
+ },
+ {
+  "t": "What is the structural definition of the 'Hanging Wall' block in an inclined fault system?",
+  "o": [
+   "The rock block lying directly above the inclined fault plane",
+   "The rock block lying directly beneath the inclined fault plane",
+   "The stationary block that experiences no tectonic displacement",
+   "The regional footwall basement complex"
+  ]
+ },
+ {
+  "t": "A borehole passes through a stratigraphic section and geologists notice a repetition of layers. This is a characteristic sign of which type of fault?",
+  "o": [
+   "Reverse fault (or Thrust fault)",
+   "Normal fault",
+   "Rotational fault",
+   "Strike-slip fault"
+  ]
+ },
+ {
+  "t": "What is the most distinct structural feature of an Angular Unconformity?",
+  "o": [
+   "Older underlying strata are tilted or folded, forming an angle with younger overlying strata",
+   "Sedimentary layers above and below the erosional boundary are parallel",
+   "Younger sedimentary layers rest directly on crystalline igneous/metamorphic basement",
+   "No erosion occurred, representing a simple temporal gap in fossil records"
+  ]
+ },
+ {
+  "t": "Which type of stress causes rock masses to be compressed or shortened along the direction of applied force?",
+  "o": [
+   "Compressional stress",
+   "Tensional stress",
+   "Shear stress",
+   "Hydrostatic stress"
+  ]
+ },
+ {
+  "t": "What is the primary stress condition required for shear faulting to occur within a rock mass?",
+  "o": [
+   "The differential stress (sigma 1 - sigma 3) exceeds the rock's shear strength",
+   "The intermediate principal stress (sigma 2) drops to zero",
+   "Hydrostatic tensile stress is applied equally in all directions",
+   "The mean stress equals the unconfined compressive strength"
+  ]
+ },
+ {
+  "t": "In an overturned fold, what is the defining structural relationship of the fold limbs?",
+  "o": [
+   "Both limbs dip in the same direction, with one limb structurally inverted",
+   "Both limbs dip away from each other at identical dip angles",
+   "The axial surface is completely horizontal",
+   "The limbs are perpendicular to one another"
+  ]
+ },
+ {
+  "t": "The surface that connects all the hinge lines of consecutive folded strata within a structural sequence is termed:",
+  "o": [
+   "Axial surface (or Axial plane)",
+   "Fold crestal plane",
+   "Inflection surface",
+   "Limb profile plane"
+  ]
+ },
+ {
+  "t": "In a transcurrent (strike-slip) tectonic regime, which of the following is true regarding fracture orientations?",
+  "o": [
+   "Both stylolitic joints and extensional fractures are vertical",
+   "Stylolitic joints are horizontal, while extensional fractures are vertical",
+   "Both stylolitic joints and extensional fractures are horizontal",
+   "Stylolitic joints are vertical, while extensional fractures are horizontal"
+  ]
+ },
+ {
+  "t": "According to official geological documentation, what is the primary rock type forming the core zone islands of Ha Long Bay, and what is its age range?",
+  "o": [
+   "Limestone, age C2-P (Carboniferous-Permian, approx. 340 to 250 million years ago)",
+   "Sandstone, age K2dr",
+   "Granite, age over 20 million years",
+   "Basalt, age 2-5 million years"
+  ]
+ },
+ {
+  "t": "On a rock's stress-strain curve, what is the point beyond which the rock cannot return to its original shape after the stress is removed?",
+  "o": [
+   "Elastic Limit",
+   "Fracture point",
+   "Limit of proportionality",
+   "Permanent Strain"
+  ]
+ },
+ {
+  "t": "In strain analysis, how is 'Dilation' specifically defined?",
+  "o": [
+   "A change in volume without a change in shape",
+   "A change in shape without a change in volume",
+   "A pure rotation of structural axes",
+   "A change in orientation without length changes"
+  ]
+ },
+ {
+  "t": "Which structural dimension is defined as the distance between two successive anticline crests or two successive syncline troughs?",
+  "o": [
+   "Wavelength of the fold",
+   "Hinge zone width",
+   "Amplitude of the fold",
+   "Interlimb angle distance"
+  ]
+ },
+ {
+  "t": "Based on standard geological sequences, which order of events produces an Angular Unconformity?",
+  "o": [
+   "Deposition -> Deformation (Tilting) -> Erosion -> Redeposition",
+   "Erosion -> Deposition -> Tilting -> Redeposition",
+   "Deformation -> Deposition -> Erosion -> Redeposition",
+   "Deposition -> Erosion -> Redeposition -> Deformation"
+  ]
+ }
+]
