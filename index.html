@@ -41,6 +41,7 @@ input[type=search]{flex:1;min-width:160px;border:1px solid var(--line);backgroun
 .o[disabled]{cursor:default}
 .o.ok{border-color:var(--ok);background:var(--okbg)}.o.ok .k{background:var(--ok);border-color:var(--ok);color:#fff}
 .o.bad{border-color:var(--bad);background:var(--badbg)}.o.bad .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.qimg{display:block;max-width:100%;max-height:300px;margin:14px auto 0;border-radius:12px;border:1px solid var(--line);background:#fff}
 .warn{margin-top:12px;font-size:12.5px;color:var(--warn);display:flex;gap:6px}
 .empty{text-align:center;color:var(--mute);padding:40px}
 footer{text-align:center;color:var(--mute);font-size:12px;padding:20px}
@@ -81,7 +82,7 @@ function render(){
   if(mode==='wrong'&&!(p!==undefined&&p!==0))return;
   n++;
   const el=document.createElement('div');el.className='q';
-  el.innerHTML=`<div class="qh"><div class="num">${k+1}</div><div class="qt">${esc(d.t)}</div></div><div class="opts"></div>`;
+  el.innerHTML=`<div class="qh"><div class="num">${k+1}</div><div class="qt">${esc(d.t)}</div></div>${d.img?`<img class="qimg" src="${d.img}" alt="Hình minh họa câu hỏi" loading="lazy">`:''}<div class="opts"></div>`;
   const box=el.querySelector('.opts');
   d.ord.forEach((oi,j)=>{
    const b=document.createElement('button');b.className='o';
@@ -91,8 +92,7 @@ function render(){
    b.onclick=()=>{picked[qi]=oi;save();render();};
    box.appendChild(b);
   });
-  if(d.t.startsWith('[Figure]'))el.insertAdjacentHTML('beforeend','<div class="warn">🖼 Câu này có hình trong đề gốc, trang không có hình</div>');
-  else if(d.unsure||UNSURE.some(u=>d.t.includes(u)))el.insertAdjacentHTML('beforeend','<div class="warn">⚠ Không chắc chắn, nên kiểm tra lại với bài giảng</div>');
+  if(d.unsure||UNSURE.some(u=>d.t.includes(u)))el.insertAdjacentHTML('beforeend','<div class="warn">⚠ Không chắc chắn, nên kiểm tra lại với bài giảng</div>');
   L.appendChild(el);
  });
  if(!n)L.innerHTML=`<div class="empty">${mode==='wrong'?'Chưa có câu sai nào 🎉':'Không tìm thấy câu nào.'}</div>`;

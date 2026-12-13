@@ -60,7 +60,8 @@
    "Reverse fault contact",
    "Nonconformity",
    "Disconformity"
-  ]
+  ],
+  "img": "img/tan-mai.png"
  },
  {
   "t": "A fold in which the two limbs are nearly parallel to each other (interlimb angle 0° to 10°) is classified as what type of fold?",
@@ -556,7 +557,8 @@
    "1 – Reverse fault, 2 – Normal fault, 3 – Sinistral strike-slip fault, 4 – Dextral strike-slip fault",
    "1 – Normal fault, 2 – Reverse fault, 3 – Dextral strike-slip fault, 4 – Sinistral strike-slip fault"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/fault-types.png"
  },
  {
   "t": "[Figure] Based on the figure described, choose the correct statement.",
@@ -566,7 +568,8 @@
    "Reverse fault, σ3 is the minimum horizontal stress, extension fractures are horizontal",
    "Reverse fault, σ1 is the maximum vertical stress, extension fractures are horizontal"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/extension-stress.png"
  },
  {
   "t": "In nature, objects whose structure and properties are the same in all directions are called:",
@@ -605,7 +608,8 @@
    "Shift (translation)",
    "Bending"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/dilation.png"
  },
  {
   "t": "[Figure] Question 45: Based on the relationship between the three stress components shown in the figure, what fault will be formed?",
@@ -614,7 +618,8 @@
    "Strike-slip fault",
    "Reverse fault"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/stress-q45.png"
  },
  {
   "t": "[Figure] Question 48: According to the figure, what type of unconformity is this?",
@@ -625,7 +630,8 @@
    "Local unconformity",
    "Angular unconformity"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/nonconformity.png"
  },
  {
   "t": "[Figure] Question 46: What type of unconformity is shown in the figure?",
@@ -636,7 +642,8 @@
    "Blended unconformity",
    "Local unconformity"
   ],
-  "src": "LMS (đáp án đã xác nhận)"
+  "src": "LMS (đáp án đã xác nhận)",
+  "img": "img/angular-unconformity.png"
  },
  {
   "t": "The formation of folds and reverse faults is usually associated with an environment dominated by which type of principal stress?",
